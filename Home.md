@@ -9,3 +9,5 @@ How do you prove the autism of this world again and again, maybe they are blind 
 autistic people searching for autism , irony is laughing at you...
 nor 
 a real proof of d world becoming TATE 
+
+all apeshit again <3
