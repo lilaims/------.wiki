@@ -11,3 +11,5 @@ nor
 a real proof of d world becoming TATE 
 
 all apeshit again <3
+
+anicris daj fight to beat the knockout winner is the GOD - GOD - Gujarat and Curly hair 2 guys or so ...
