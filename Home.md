@@ -1,4 +1,5 @@
 Welcome to the ------ wiki!
+![blob](https://github.com/lilaims/------/assets/69478966/16407758-b18b-43ae-81fc-d33c4990e2e8)
 
 My Blue eyed Honey
 
