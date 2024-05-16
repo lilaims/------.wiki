@@ -3,7 +3,7 @@ Welcome to the ------ wiki!
 
 My Blue eyed Honey
 
-no ganfhi no hitler no fucking saint so fuck you 
+so fuck you 
 just an average Indian 
 in all the air the leaders the puppet coz its a flat world of flat hierarchy...
 
