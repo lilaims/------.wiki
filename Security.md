@@ -18,3 +18,8 @@
 
 ![image](https://github.com/lilaims/------/assets/69478966/f3100619-9df0-4c7f-a874-63b6bf54eaef)
 
+My Virtual Private Cloud Idea
+If exploited by Indians, Saudis == Google , it is their benefit 
+on the path to exploiting the ideas of families im no part of it 
+
+It was sole purpose of divergent thinking not cheap slum mentality.
