@@ -7,4 +7,6 @@ Artificial Intelligence
 
 Quantum Entanglement
 
+Google Microsoft Meta
+
 Autism
