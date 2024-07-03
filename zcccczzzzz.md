@@ -7,6 +7,7 @@ tmrw day will be night night will be day
 ability to control ones brain from far distance either scientific or non scientific way
 has been there 
 
+all heads are cunt rolled by switzerland
 
 Stupid ugly old monkey
 wat is it to feed the whole world
