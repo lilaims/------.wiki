@@ -36,3 +36,7 @@ Source: Conversation with Copilot, [1](https://grist.org/food/so-can-we-really-f
 ([2](https://www.nationalgeographic.com/environment/article/how-to-feed-the-world-without-destroying-the-planet)) How to feed the world without destroying the planet - National Geographic. https://www.nationalgeographic.com/environment/article/how-to-feed-the-world-without-destroying-the-planet.
 ([3](https://www.sciencedaily.com/releases/2019/09/190911113021.htm)) How can we feed the world without overwhelming the planet?. https://www.sciencedaily.com/releases/2019/09/190911113021.htm.
 (4) Can we feed the world and ensure no one goes hungry? | UN News. https://news.un.org/en/story/2019/10/1048452.
+
+piece of shite elephant this rape is their ..
+![image](https://github.com/user-attachments/assets/40b98602-3776-4e15-91cb-b58ff7365abc)
+
