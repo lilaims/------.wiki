@@ -7,4 +7,5 @@ The Making of a Joker
 Sad Saudi in partnership with india 
 
 n The Rape Begins
+dey tell New York s the rape controller
 Not once but thousands atleast
