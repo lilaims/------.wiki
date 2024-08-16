@@ -41,3 +41,4 @@ piece of shite elephant this rape is their ..
 ![image](https://github.com/user-attachments/assets/40b98602-3776-4e15-91cb-b58ff7365abc)
 
 qmul and india slumfuck cunts they are all cunts afraid to admit cunts 
+the slum ccup - america qmul saudi india middle east - these countries are playing 
